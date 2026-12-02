@@ -13,7 +13,7 @@ const services = [
     img: "/home/service-design-build.jpg",
     alt: "Flagstone patio and outdoor living space",
     title: "Landscape Design-Build",
-    body: "We design the landscape, build it, and stand behind it for the next thirty years. California natives, drought-tolerant palettes, and mature trees set at scale.",
+    body: "I choose trees and understory plants for your soil, summer sun, and available water. We look at their mature size together so you can see where you’ll have shade and which views will stay open.",
     points: [
       "Computational 30-year design simulation",
       'Mature tree installation (up to 60" box)',
@@ -82,8 +82,10 @@ export default function Home() {
               Sacramento foothills.
             </h1>
             <p className="text-[17px] text-gray-600 mb-8 max-w-[46ch] leading-relaxed">
-              Design-build for Granite Bay, Loomis, and Auburn. Heavy hardscape, mature trees, and
-              thirty-year planting plans — one shop, one set of hands, start to finish.
+              I’m Elliot Telford. I bring a decade of hands-on landscaping experience to your
+              property. On our first walk, I look at what grows well, where rain collects, and
+              how you want to use the yard. That guides everything from tree placement to the
+              grade of a new patio.
             </p>
             <div className="flex flex-wrap gap-3">
               <Link
@@ -254,9 +256,10 @@ export default function Home() {
                   Standing water, soggy lawn, or a slope that washes out?
                 </h2>
                 <p className="text-[15.5px] text-primary-100/90 leading-relaxed mb-7 max-w-[52ch]">
-                  Foothill clay holds water against foundations, walls, and roots all winter. We dig,
-                  pipe, backfill, and regrade so it leaves on its own — then put the landscape back so
-                  you never see the work.
+                  I trace runoff from the roof and uphill slopes to see where it pools and where it
+                  can drain. Once we know how water moves across your property, I can explain
+                  whether reshaping the grade, collecting surface water, or installing a French
+                  drain makes sense for your yard.
                 </p>
                 <div className="flex flex-wrap gap-3">
                   <Link
@@ -329,7 +332,7 @@ export default function Home() {
             What Clients Say
           </div>
           <h2 className="text-[clamp(27px,3.2vw,38px)] font-extrabold tracking-tight text-gray-900">
-            Trusted With Valuable Properties
+            A homeowner’s experience
           </h2>
           <div className="max-w-[820px] mx-auto mt-11 bg-white border-2 border-earth-300 rounded-2xl px-8 py-11 md:px-[52px] shadow-[0_18px_40px_-22px_rgba(20,26,18,0.3)]">
             <div className="text-yellow-500 text-xl tracking-[4px] mb-[18px]">★★★★★</div>
@@ -346,7 +349,7 @@ export default function Home() {
               </span>
             </div>
             <span className="inline-block mt-[22px] text-[13.5px] text-gray-500">
-              Google reviews — coming soon
+              William also rated Telford Landscaping 5 out of 5 on Google.
             </span>
           </div>
         </div>
@@ -390,8 +393,9 @@ export default function Home() {
           <div className="mt-8 grid grid-cols-1 lg:grid-cols-[0.9fr_1.1fr] gap-12 lg:gap-16">
             <div>
               <p className="text-[16.5px] text-gray-600 mb-6 leading-relaxed">
-                If you&rsquo;re planning an estate landscape in Granite Bay, Loomis, or the Sacramento
-                foothills, tell us about the property. We&rsquo;ll be in touch.
+                Tell me where your property is and what you’d like to change. A puddle that lingers
+                after rain, a tree you want to keep, or a spot where you’d like to sit in the
+                shade is a good place to start.
               </p>
               <a href={siteConfig.phoneHref} className="block border-t border-earth-200 py-[18px] group">
                 <span className="flex items-center gap-2 text-[11.5px] font-bold tracking-[0.16em] uppercase text-gray-500 mb-1">
