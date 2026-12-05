@@ -222,8 +222,8 @@ export default function DrainageTrenchingPage() {
           <div className="relative">
             <div className="frame-earth rotate-[0.6deg]">
               <Image
-                src="/portfolio/retaining-wall-90ft.jpg"
-                alt="Ninety-foot segmental block retaining wall mid-build, with drain rock and a perforated drain line behind the block"
+                src="/portfolio/carmichael-trenching.webp"
+                alt="Open trenches with white piping and vertical risers beside a pond in a Carmichael backyard"
                 width={840}
                 height={630}
                 priority
@@ -231,9 +231,9 @@ export default function DrainageTrenchingPage() {
               />
             </div>
             <div className="absolute left-2.5 sm:-left-3.5 bottom-6 bg-white border border-earth-200 rounded-xl px-[18px] py-3 shadow-[0_12px_28px_-14px_rgba(20,26,18,0.35)] text-[13px] font-semibold text-gray-900 leading-snug">
-              90-ft wall, drained behind the block
+              Carmichael backyard · installation in progress
               <span className="block text-[11.5px] font-medium text-gray-500">
-                Drain rock + perforated line, daylighted out
+                Trenching and piping, before backfill
               </span>
             </div>
           </div>
@@ -404,8 +404,8 @@ export default function DrainageTrenchingPage() {
         <div className="max-w-6xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           <div className="frame-earth rotate-[-0.6deg]">
             <Image
-              src="/home/service-hardscape.jpg"
-              alt="Engineered block retaining wall on a graded slope"
+              src="/portfolio/citrus-heights-retaining-wall.webp"
+              alt="Gray block retaining wall defining a raised planting bed in Citrus Heights"
               width={840}
               height={630}
               className="aspect-[4/3] w-full object-cover"

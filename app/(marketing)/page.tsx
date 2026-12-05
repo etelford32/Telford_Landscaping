@@ -6,6 +6,7 @@ import { projects } from "@/lib/portfolio";
 import BeforeAfterSlider from "@/components/home/BeforeAfterSlider";
 import CaliforniaTabs from "@/components/home/CaliforniaTabs";
 import PortfolioCarousel from "@/components/home/PortfolioCarousel";
+import AntelopeProgress from "@/components/portfolio/AntelopeProgress";
 import LeadForm from "@/components/LeadForm";
 
 const services = [
@@ -22,8 +23,8 @@ const services = [
     link: { label: "Start a design", href: "#contact", cta: "service-design-build" },
   },
   {
-    img: "/home/service-hardscape.jpg",
-    alt: "Engineered block retaining wall on a graded slope",
+    img: "/portfolio/citrus-heights-retaining-wall.webp",
+    alt: "Gray block retaining wall separating a raised planting bed from the lower yard in Citrus Heights",
     title: "Heavy Hardscape",
     body: "Retaining walls, grading, and stonework in Sierra granite and cast block. Forged iron gates and cedar fences milled long and joined tight. Built once, to last.",
     points: [
@@ -220,6 +221,7 @@ export default function Home() {
                   alt={s.alt}
                   width={640}
                   height={480}
+                  sizes="(max-width: 768px) 90vw, 30vw"
                   className="aspect-[4/3] w-full object-cover rounded-lg shadow-[0_0_0_1px_#e8dcc4]"
                 />
                 <div className="px-3.5 pt-5 pb-3.5">
@@ -278,6 +280,9 @@ export default function Home() {
                   </Link>
                 </div>
               </div>
+              <div>
+                <Image src="/portfolio/carmichael-trenching.webp" alt="Open trenches and piping during a Carmichael backyard installation" width={800} height={1067} sizes="(max-width: 1024px) 90vw, 45vw" className="w-full aspect-[4/3] object-cover rounded-xl mb-4" />
+                <p className="text-sm text-primary-100 mb-5">Carmichael · Trenching and piping, photographed before backfill</p>
               <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 {drainageServices.map((d) => (
                   <li
@@ -292,6 +297,7 @@ export default function Home() {
                   </li>
                 ))}
               </ul>
+              </div>
             </div>
           </div>
         </div>
@@ -308,8 +314,7 @@ export default function Home() {
               Built by Hand, in the Foothills
             </h2>
             <p className="text-[16.5px] text-gray-600">
-              Decks, steps, gates, fences, and structures — carpentry is part of the shop, not a
-              subcontract.
+              From Carmichael trenching to Antelope xeriscape, retaining walls, and custom gates: see the work below the surface and the landscape that grows above it.
             </p>
           </div>
           <PortfolioCarousel slides={portfolioSlides} />
@@ -324,6 +329,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <AntelopeProgress />
 
       {/* ── REVIEW ── */}
       <section className="py-20 lg:py-24 border-y border-earth-200 bg-gradient-to-b from-earth-50 to-white">

@@ -17,11 +17,12 @@ import { CallLink, EmailLink } from "@/components/ContactActions";
 import PortfolioGallery from "@/components/portfolio/PortfolioGallery";
 import StickyContactBar from "@/components/portfolio/StickyContactBar";
 import BeforeAfterSlider from "@/components/home/BeforeAfterSlider";
+import AntelopeProgress from "@/components/portfolio/AntelopeProgress";
 import LeadForm from "@/components/LeadForm";
 
 export const metadata: Metadata = {
-  title: `Portfolio | Redwood Fences, Decks, Retaining Walls & Patios — ${siteConfig.name}`,
-  description: `Real projects, real photos: custom redwood gates and fence lines, timber carports, decks, flagstone patios, and retaining walls across ${siteConfig.cities.join(", ")}. Call or text ${siteConfig.phone} for a free on-site estimate.`,
+  title: `Portfolio | Drainage, Xeriscape, Fences & Retaining Walls — ${siteConfig.name}`,
+  description: `Real projects, real photos: drainage and trenching, xeriscape and one-year planting progress, custom gates, fences, decks, and retaining walls across ${siteConfig.cities.join(", ")}. Call or text ${siteConfig.phone} for a free on-site estimate.`,
   keywords:
     "landscaping portfolio Granite Bay, redwood fence builder Loomis, custom gate Auburn CA, retaining wall contractor Roseville, flagstone patio Sacramento foothills, redwood deck builder Lincoln CA, timber carport, landscape contractor near me",
   alternates: { canonical: "/portfolio" },
@@ -95,7 +96,7 @@ export default function PortfolioPage() {
       },
       {
         "@type": "ImageGallery",
-        name: `${siteConfig.name} — completed projects`,
+        name: `${siteConfig.name} — project photographs`,
         url: `${siteUrl}/portfolio`,
         associatedMedia: projects.map((p) => ({
           "@type": "ImageObject",
@@ -126,8 +127,8 @@ export default function PortfolioPage() {
               <span className="text-primary-300">put your hand on.</span>
             </h1>
             <p className="text-[17px] text-primary-100/90 mb-8 max-w-[46ch] leading-relaxed">
-              Every photo below is our own crew&rsquo;s work — redwood gates and fence lines, decks,
-              timber structures, flagstone, and retaining walls built across the Sacramento foothills.
+              Explore our photographed work — drainage and trenching, water-smart front yards,
+              fences, gates, decks, and retaining walls across the Sacramento region.
               See something you want on your property? It takes one call.
             </p>
 
@@ -202,14 +203,15 @@ export default function PortfolioPage() {
             Built by Hand, in the Foothills
           </h2>
           <p className="text-[16.5px] text-gray-600 max-w-2xl mx-auto">
-            Tap any project for the full photo and how it was built. Carpentry, stonework, and
-            grading are all in-house — one crew, one number to call.
+            Choose a project type, then open a photo for the story. Installation views and planting follow-ups are labeled so you can see each stage of the work.
           </p>
         </div>
         <div className="mt-10">
           <PortfolioGallery projects={projects} />
         </div>
       </section>
+
+      <AntelopeProgress />
 
       {/* ── MID-PAGE CTA BAND ── */}
       <section className="bg-gradient-to-br from-primary-800 to-primary-900 text-white">

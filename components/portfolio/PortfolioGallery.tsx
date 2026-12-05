@@ -18,6 +18,7 @@ import { trackEvent } from "@/lib/analytics";
 export default function PortfolioGallery({ projects }: { projects: Project[] }) {
   const [category, setCategory] = useState<Category>("All");
   const [openIndex, setOpenIndex] = useState<number | null>(null);
+  const dialogRef = useRef<HTMLDivElement>(null);
   const closeRef = useRef<HTMLButtonElement>(null);
   const restoreFocusRef = useRef<HTMLElement | null>(null);
 
@@ -46,9 +47,20 @@ export default function PortfolioGallery({ projects }: { projects: Project[] }) 
   useEffect(() => {
     if (openIndex === null) return;
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") close();
-      else if (e.key === "ArrowRight") step(1);
-      else if (e.key === "ArrowLeft") step(-1);
+      if (e.key === "Tab") {
+        const controls = dialogRef.current?.querySelectorAll<HTMLElement>('a[href], button:not([disabled]), [tabindex="0"]');
+        if (!controls?.length) return;
+        const first = controls[0];
+        const last = controls[controls.length - 1];
+        if (e.shiftKey && document.activeElement === first) {
+          e.preventDefault(); last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault(); first.focus();
+        }
+      }
+      if (e.key === "Escape") { e.preventDefault(); close(); }
+      else if (e.key === "ArrowRight") { e.preventDefault(); step(1); }
+      else if (e.key === "ArrowLeft") { e.preventDefault(); step(-1); }
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
@@ -74,7 +86,7 @@ export default function PortfolioGallery({ projects }: { projects: Project[] }) 
           <div
             role="group"
             aria-label="Filter projects by type"
-            className="flex gap-2.5 overflow-x-auto [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden sm:flex-wrap sm:justify-center"
+            className="flex flex-wrap gap-2.5 justify-center"
           >
             {categories.map((c) => {
               const count = c === "All" ? projects.length : projects.filter((p) => p.category === c).length;
@@ -103,6 +115,8 @@ export default function PortfolioGallery({ projects }: { projects: Project[] }) 
         </div>
       </div>
 
+      <p role="status" aria-live="polite" className="sr-only">{visible.length} projects shown for {category}</p>
+
       {/* ── Grid ── */}
       <div className="max-w-6xl mx-auto px-6 py-12 lg:py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
@@ -121,7 +135,6 @@ export default function PortfolioGallery({ projects }: { projects: Project[] }) 
                   width={800}
                   height={600}
                   sizes="(max-width: 768px) 92vw, (max-width: 1024px) 46vw, 31vw"
-                  priority={i < 3}
                   className="aspect-[4/3] w-full object-cover transition duration-500 group-hover:scale-[1.04]"
                 />
                 <span className="absolute top-3 left-3 bg-white/90 backdrop-blur-sm text-primary-900 px-3 py-1 rounded-full text-[11.5px] font-bold tracking-wide">
@@ -187,6 +200,7 @@ export default function PortfolioGallery({ projects }: { projects: Project[] }) 
       {/* ── Lightbox ── */}
       {active && (
         <div
+          ref={dialogRef}
           role="dialog"
           aria-modal="true"
           aria-label={`${active.title} — project detail`}

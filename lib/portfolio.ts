@@ -9,6 +9,8 @@
 
 export const categories = [
   "All",
+  "Drainage & Trenching",
+  "Water-Smart Landscapes",
   "Fences & Gates",
   "Decks & Carpentry",
   "Walls & Grading",
@@ -42,6 +44,137 @@ export interface Project {
 }
 
 export const projects: Project[] = [
+  {
+    slug: "carmichael-trenching",
+    title: "Carmichael Trenching",
+    category: "Drainage & Trenching",
+    image: "/portfolio/carmichael-trenching.webp",
+    alt: "Open trenches with white pipe and vertical risers beside a backyard pond in Carmichael",
+    tagline: "The work below the surface deserves a closer look.",
+    description: "Photographed during installation: open trench runs and piping across a Carmichael backyard. Planning a drainage project starts with understanding the grade, access, and a suitable outlet. Tell us where water collects and we can walk through the options on site.",
+    specs: [
+      "In progress",
+      "Trenching",
+      "Piping"
+    ],
+    details: [
+      "Open trench routes visible before backfill",
+      "Piping and vertical risers shown during installation",
+      "Ask about drainage, grading, and restoring the landscape together"
+    ],
+    location: "Carmichael"
+  },
+  {
+    slug: "citrus-heights-retaining-wall",
+    title: "Citrus Heights Retaining Wall",
+    category: "Walls & Grading",
+    image: "/portfolio/citrus-heights-retaining-wall.webp",
+    alt: "Gray block retaining wall separating a raised planted bed from a cleared side yard",
+    tagline: "Give a sloping edge a clear purpose.",
+    description: "A gray segmental block wall defines the planted edge of this Citrus Heights yard. The long run and corner separate the higher planting bed from the lower open area. Have a slope cutting into your usable space? Let’s look at the grade and discuss a wall that fits the property.",
+    specs: [
+      "Block wall",
+      "Raised planting edge"
+    ],
+    details: [
+      "Long block wall with a return at the corner",
+      "Upper planting area separated from the lower yard",
+      "Photographed before finish landscaping in the lower area"
+    ],
+    location: "Citrus Heights"
+  },
+  {
+    slug: "antelope-xeriscape",
+    title: "Antelope Xeriscape Front Yard",
+    category: "Water-Smart Landscapes",
+    image: "/portfolio/antelope-xeriscape.webp",
+    alt: "Antelope corner-lot front yard with rock groundcover, boulders, and newly planted low-water beds",
+    tagline: "Less lawn. More room for a landscape to grow.",
+    description: "Rock groundcover, boulders, and planting beds give this Antelope corner lot a new front-yard composition. This is the installation view; the one-year follow-up shows how the planting develops. Thinking about replacing lawn? We can discuss plant choices, irrigation, and ongoing care for your site.",
+    specs: [
+      "Xeriscape",
+      "Installation view"
+    ],
+    details: [
+      "Rock groundcover across the front-yard beds",
+      "Boulders and planting arranged along the sidewalk",
+      "Paired with a one-year follow-up photograph"
+    ],
+    location: "Antelope"
+  },
+  {
+    slug: "antelope-one-year",
+    title: "Antelope: One Year Later",
+    category: "Water-Smart Landscapes",
+    image: "/portfolio/antelope-one-year.webp",
+    alt: "Red flowering plants and established shrubs among rocks in the Antelope front yard one year later",
+    tagline: "The next chapter: color, growth, and a fuller front yard.",
+    description: "The one-year follow-up brings the Antelope planting into focus: red flowers, fuller shrubs, and the same rock-and-boulder framework. The two views were taken from different positions, so they are presented side by side rather than as an aligned before-and-after.",
+    specs: [
+      "One-year follow-up",
+      "Planting progress"
+    ],
+    details: [
+      "Follow-up of the Antelope xeriscape project",
+      "Flowering plants fill out the rock-edged beds",
+      "Rock groundcover and boulders remain visible around the fuller planting"
+    ],
+    location: "Antelope"
+  },
+  {
+    slug: "auburn-fence",
+    title: "Auburn Fence",
+    category: "Fences & Gates",
+    image: "/portfolio/auburn-fence.webp",
+    alt: "Vertical wood privacy fence with a capped top above a concrete wall beside a mature tree in Auburn",
+    tagline: "A defined boundary, built around the yard.",
+    description: "A tall wood fence follows the edge above an existing wall in this Auburn yard. Vertical boards and a capped top create a warm boundary beside mature trees. Bring us your priorities for privacy, access, and the look of the boundary, and we will discuss the layout and materials during an on-site estimate.",
+    specs: [
+      "Privacy fencing",
+      "Auburn"
+    ],
+    details: [
+      "Residential fence project",
+      "Discuss privacy, gate access, and property layout on site"
+    ],
+    location: "Auburn"
+  },
+  {
+    slug: "front-yard-gate",
+    title: "Horizontal-Board Front Yard Gate",
+    category: "Fences & Gates",
+    image: "/portfolio/front-yard-gate.webp",
+    alt: "Wide horizontal wood gate and matching pedestrian gate with black posts and strap hinges",
+    tagline: "A welcoming entrance with everyday access in mind.",
+    description: "Horizontal wood boards meet black posts and hardware in this front-yard entry. The wide gate is paired with a narrower pedestrian gate, giving the entrance a coordinated look. Need a gate that belongs with your fence and house? Start with the opening, access needs, and a free estimate.",
+    specs: [
+      "Horizontal boards",
+      "Matching walk gate"
+    ],
+    details: [
+      "Wide gate beside a matching pedestrian gate",
+      "Black posts, strap hinges, and latch hardware",
+      "Coordinated horizontal board pattern"
+    ]
+  },
+  {
+    slug: "privacy-fence-2021",
+    title: "Street-Side Privacy Fence",
+    category: "Fences & Gates",
+    image: "/portfolio/privacy-fence-2021.webp",
+    alt: "Long capped wood privacy fence along a residential sidewalk",
+    tagline: "A continuous fence line that frames the property.",
+    description: "A long wood privacy fence defines the edge of this residential property. A continuous top line and closely spaced boards give the boundary a consistent appearance. Ask us about replacing an aging fence or coordinating a new run with existing gates.",
+    specs: [
+      "Privacy fence",
+      "Street frontage"
+    ],
+    details: [
+      "Long residential boundary beside the sidewalk",
+      "Continuous capped top line",
+      "Full-height boards for visual privacy"
+    ]
+  },
   {
     slug: "redwood-archway-gate",
     title: "Redwood Archway Gate",

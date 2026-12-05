@@ -84,6 +84,7 @@ export default function PortfolioCarousel({ slides }: { slides: Slide[] }) {
                   alt={s.alt}
                   width={720}
                   height={540}
+                  sizes="(max-width: 768px) 82vw, 560px"
                   className="aspect-[4/3] w-full object-cover"
                 />
               </div>
