@@ -22,8 +22,8 @@ const content: LeadPageContent = {
   intro:
     "Natives and Mediterranean palettes matched to foothill soil, drip irrigation tuned by season, and turf conversions that qualify for local water-agency rebates. Lush is a design choice — thirsty doesn't have to be.",
   heroImage: {
-    src: "/home/whitney-oaks-after.jpg",
-    alt: "Drought-tolerant foothill frontage planted with natives and Mediterranean species",
+    src: "/portfolio/antelope-one-year.webp",
+    alt: "Antelope xeriscape one year later, with red flowers and fuller shrubs among rocks",
   },
   facts: [
     { stat: "Rebates", label: "many California agencies pay for lawn conversion" },
@@ -71,8 +71,8 @@ const content: LeadPageContent = {
     "We handle the parts most homeowners dread — the turf removal, the rebate paperwork, and the irrigation retrofit — and tune the system by season so established plantings can lean on winter rain.",
   ],
   pitchImage: {
-    src: "/home/service-design-build.jpg",
-    alt: "Established drought-tolerant planting with decomposed granite pathways",
+    src: "/portfolio/antelope-xeriscape.webp",
+    alt: "Antelope front-yard xeriscape at installation with rock groundcover and boulders",
   },
   service: "Water-Smart / Drought-Tolerant",
   formHeading: "Get a free water-smart bid",
